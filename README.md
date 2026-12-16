@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/demo.gif?v=2" alt="CSS Signage — Control Any Android TV From Your Phone" width="100%" />
+  <img src="./assets/hero-banner.png" alt="CSS Signage — Change your shop TV from your phone" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/demo.gif?v=2" alt="CSS Signage Demo" width="100%" />
 </p>
 
 <h1 align="center">CSS Signage</h1>

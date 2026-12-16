@@ -66,13 +66,13 @@ Most shop owners already own an Android TV — yet they are still climbing on a 
 
 ## See it in the app
 
-Real Flutter app screens in motion — built for Android Phones &amp; Android TVs.
+Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Salons, Retail Stores, Gyms &amp; Clinics.
 
-| Home Dashboard | Ready-Made 16:9 &amp; 9:16 Templates |
+| Free-Form Canvas Editor | AI Magic Designer |
 | :---: | :---: |
-| <img src="./assets/ui_1_home.gif" alt="Home Dashboard" width="100%" /> | <img src="./assets/ui_2_templates.gif" alt="Templates" width="100%" /> |
-| **Quick Price Edit (15 Seconds)** | **Android TV Player (24/7 Offline)** |
-| <img src="./assets/ui_3_price.gif" alt="Quick Price Edit" width="100%" /> | <img src="./assets/ui_4_tv.gif" alt="Android TV Player" width="100%" /> |
+| <img src="./assets/card_1.jpg" alt="Free-Form Canvas Editor" width="400" /> | <img src="./assets/card_2.jpg" alt="AI Magic Designer" width="400" /> |
+| **Multi-TV Sync &amp; Screen Groups** | **24/7 Live Android TV Display** |
+| <img src="./assets/card_3.jpg" alt="Multi-TV Sync & Screen Groups" width="400" /> | <img src="./assets/card_4.jpg" alt="24/7 Live Android TV Display" width="400" /> |
 
 ---
 

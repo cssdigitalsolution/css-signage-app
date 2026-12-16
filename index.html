@@ -97,9 +97,10 @@
   .shots {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;
   }
-  .shots video {
-    width: 100%; border-radius: 18px; border: 1.5px solid #1E293B;
-    box-shadow: 0 14px 36px rgba(15,23,42,0.16); display: block; background: #081A1E;
+  .shots img {
+    width: 100%; aspect-ratio: 4 / 5; object-fit: cover;
+    border-radius: 18px; border: 1.5px solid #E2E8F0;
+    box-shadow: 0 14px 36px rgba(15,23,42,0.10); display: block;
   }
 
   .note {
@@ -195,10 +196,10 @@
   <section class="section">
     <h3>See It in the App</h3>
     <div class="shots">
-      <video autoplay loop muted playsinline><source src="./assets/ui_1_home.mp4" type="video/mp4" /></video>
-      <video autoplay loop muted playsinline><source src="./assets/ui_2_templates.mp4" type="video/mp4" /></video>
-      <video autoplay loop muted playsinline><source src="./assets/ui_3_price.mp4" type="video/mp4" /></video>
-      <video autoplay loop muted playsinline><source src="./assets/ui_4_tv.mp4" type="video/mp4" /></video>
+      <img src="./assets/card_1.jpg" alt="Free-Form Canvas Editor" />
+      <img src="./assets/card_2.jpg" alt="AI Magic Designer" />
+      <img src="./assets/card_3.jpg" alt="Multi-TV Sync & Screen Groups" />
+      <img src="./assets/card_4.jpg" alt="24/7 Live Android TV Display" />
     </div>
   </section>
 

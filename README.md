@@ -66,13 +66,13 @@ Most shop owners already own an Android TV — yet they are still climbing on a 
 
 ## See it in the app
 
-Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Salons, Retail Stores, Gyms & Clinics.
+Real animated app workflows — every step shown inside the phone & TV interface.
 
-| Free-Form Canvas Editor | AI Magic Designer |
+| Pick a template or use AI | Change any price in 15 seconds |
 | :---: | :---: |
-| <img src="./assets/screen_1.jpg" alt="Canvas Editor" width="100%" /> | <img src="./assets/screen_2.jpg" alt="AI Magic Designer" width="100%" /> |
-| **Multi-TV Sync & Screen Groups** | **24/7 Live Android TV Display** |
-| <img src="./assets/screen_3.jpg" alt="Multi-TV Sync" width="100%" /> | <img src="./assets/screen_4.jpg" alt="Live TV Display" width="100%" /> |
+| <img src="./assets/ui_1_templates.gif" alt="Templates & AI Magic" width="100%" /> | <img src="./assets/ui_2_price.gif" alt="Quick Price Edit" width="100%" /> |
+| **Send to TVs with 0% internet** | **Plays 24/7 offline on Android TV** |
+| <img src="./assets/ui_3_sync.gif" alt="Multi-TV Local Sync" width="100%" /> | <img src="./assets/ui_4_tv.gif" alt="Live 24/7 Android TV Player" width="100%" /> |
 
 ---
 

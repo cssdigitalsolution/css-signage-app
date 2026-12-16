@@ -1,8 +1,91 @@
-# CSS Signage — Official Downloads
+<p align="center">
+  <img src="./assets/demo.gif" alt="CSS Signage — Control Any Android TV From Your Phone" width="100%" />
+</p>
 
-Turn any Android TV or Fire TV into a live digital menu board, gold-rate display, or shop promo screen — controlled straight from your Android phone with **0% internet required**.
+<h1 align="center">CSS Signage</h1>
 
-- **Official Download Page:** https://cssdigitalsolution.github.io/css-signage-app/
-- **Direct APK Releases:** https://github.com/cssdigitalsolution/css-signage-app/releases/latest
-- **Privacy Policy:** https://cssdigitalsolution.github.io/css-signage-privacy/
-- **Support:** cssdigitalsolution@gmail.com
+<h3 align="center">Turn any Android TV into smart digital signage — straight from your phone.</h3>
+
+<p align="center">
+  <strong>CSS Signage is a two-app wireless signage system built for shops, cafés, restaurants, jewellers, salons, and gyms.</strong><br/>
+  No USB pen drives. No monthly cloud fees. Works with <strong>0% internet</strong> over local Wi-Fi or your phone's hotspot.
+</p>
+
+<p align="center">
+  <a href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk"><strong>⬇️ Download Controller APK (Android Phone)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk"><strong>📺 Download TV Player APK (Android TV / Fire TV)</strong></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-6.0%2B-10B981?style=flat-square&logo=android&logoColor=white" alt="Android 6.0+" />
+  <img src="https://img.shields.io/badge/Android%20TV%20%2F%20Fire%20TV-Supported-0F5257?style=flat-square" alt="Android TV & Fire TV" />
+  <img src="https://img.shields.io/badge/Offline%20Mode-0%25%20Internet-F59E0B?style=flat-square" alt="0% Internet" />
+  <img src="https://img.shields.io/badge/Launch-Free%20to%20Start-10B981?style=flat-square" alt="Free to Start" />
+</p>
+
+<p align="center">
+  <a href="https://cssdigitalsolution.github.io/css-signage-app/">Official Download Page</a> ·
+  <a href="#why-this-exists">Why this exists</a> ·
+  <a href="#how-it-compares">How it compares</a> ·
+  <a href="#see-it-in-the-app">See it in the app</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="https://cssdigitalsolution.github.io/css-signage-privacy/">Privacy Policy</a>
+</p>
+
+<p align="center">
+  <sub>ready-made 16:9 &amp; 9:16 templates · AI Magic designer · 15-second quick price edit · 24/7 local TV offline cache · multi-screen groups · optional Google Drive cloud sync</sub>
+</p>
+
+---
+
+## Why this exists
+
+Most shop owners already own an Android TV — yet they are still climbing on a chair with a **USB pen drive** just to change one dish price or daily gold rate, or paying **$20–$30/month per screen** for cloud signage that goes blank the moment shop Wi-Fi drops.
+
+**CSS Signage** replaces USB sticks and expensive subscriptions with two lightweight apps:
+1. **CSS Signage Controller** on your Android phone — design menus, promos, or rate boards in seconds and edit prices in 15 seconds.
+2. **CSS Signage TV Player** on your shop's Android TV or Fire TV — receives everything directly over local Wi-Fi or your phone's hotspot and saves every photo, video, and font locally so it plays **24/7 offline without buffering**.
+
+> Your phone is the studio. Your Android TV is the live shop display. Zero internet required.
+
+---
+
+## How it compares
+
+| Feature | USB Pen Drive | Cloud Signage ($25/mo) | **CSS Signage** |
+|---|---|---|---|
+| Change a price in 15 seconds | ❌ Climb chair, unplug USB | ⚠️ Needs web portal + internet | ✅ **Quick Price Edit on phone** |
+| Works with 0% internet | ✅ Yes | ❌ Blank screen if Wi-Fi drops | ✅ **Direct local Wi-Fi / Hotspot** |
+| Plays 24/7 offline locally | ✅ Yes | ❌ Buffers on slow Wi-Fi | ✅ **Full local TV cache** |
+| Wide (16:9) & Tall (9:16) TVs | ⚠️ Manual video export | ✅ Yes | ✅ **Built-in 16:9 & 9:16 + Rotation** |
+| Remote Multi-Branch Updates | ❌ Impossible | ✅ Paid per screen | ✅ **Optional Google Drive Cloud Sync** |
+| Launch Cost | Free (manual hassle) | $20–$30 / screen / month | ✅ **Free to Start** |
+
+---
+
+## See it in the app
+
+Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Salons, Retail Stores, Gyms & Clinics.
+
+| Free-Form Canvas Editor | AI Magic Designer |
+| :---: | :---: |
+| <img src="./assets/screen_1.jpg" alt="Canvas Editor" width="100%" /> | <img src="./assets/screen_2.jpg" alt="AI Magic Designer" width="100%" /> |
+| **Multi-TV Sync & Screen Groups** | **24/7 Live Android TV Display** |
+| <img src="./assets/screen_3.jpg" alt="Multi-TV Sync" width="100%" /> | <img src="./assets/screen_4.jpg" alt="Live TV Display" width="100%" /> |
+
+---
+
+## Quick start
+
+1. **Install on Android Phone:** Download [CSS-Signage-Controller-release.apk](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk)
+2. **Install on Android TV / Fire TV:** Download [CSS-Signage-TV-Player-release.apk](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)
+3. **Connect & Broadcast:** Put your phone and TV on the same Wi-Fi (or turn on your phone's hotspot), pick a template, and tap **Send to TV**.
+
+---
+
+<p align="center">
+  <strong>Official Download Page:</strong> <a href="https://cssdigitalsolution.github.io/css-signage-app/">cssdigitalsolution.github.io/css-signage-app</a> ·
+  <strong>Support:</strong> <a href="mailto:cssdigitalsolution@gmail.com">cssdigitalsolution@gmail.com</a> ·
+  <a href="https://cssdigitalsolution.github.io/css-signage-privacy/">Privacy Policy</a>
+</p>

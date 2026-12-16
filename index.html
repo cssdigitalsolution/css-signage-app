@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CSS Signage — Free Download for Android Phone &amp; Android TV</title>
+<meta name="description" content="Turn any Android TV or Fire TV into a live digital menu board, gold-rate display, or shop promo screen straight from your phone. 0% internet required." />
+<link rel="icon" href="./assets/app_icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #F4FAF8 0%, #FFFFFF 45%, #F8FAFC 100%);
+    color: #0F172A; line-height: 1.5;
+  }
+  .container { max-width: 1020px; margin: 0 auto; padding: 28px 20px 64px; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 24px; border-bottom: 1px solid #E2E8F0;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 20px; color: #0F5257; text-decoration: none; }
+  .brand img { width: 42px; height: 42px; border-radius: 12px; box-shadow: 0 6px 16px rgba(15,82,87,0.2); }
+  .badge-free {
+    font-size: 13px; font-weight: 800; color: #047857;
+    background: #D1FAE5; border: 1px solid #6EE7B7;
+    padding: 6px 14px; border-radius: 999px;
+  }
+
+  .hero { text-align: center; padding: 52px 0 36px; }
+  .hero h1 {
+    font-size: clamp(32px, 5vw, 52px); font-weight: 900; letter-spacing: -0.035em;
+    line-height: 1.08; color: #0F172A; max-width: 780px; margin: 0 auto;
+  }
+  .hero h1 span { color: #0F5257; }
+  .hero p {
+    font-size: clamp(16px, 2.2vw, 20px); color: #475569;
+    max-width: 660px; margin: 16px auto 0;
+  }
+  .pills {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px;
+  }
+  .pill {
+    font-size: 13px; font-weight: 700; color: #0F5257;
+    background: #ECFDF5; border: 1px solid #A7F3D0;
+    padding: 7px 14px; border-radius: 999px;
+  }
+
+  .dl-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 20px; margin-top: 34px;
+  }
+  .dl-card {
+    background: #FFFFFF; border: 2px solid #E2E8F0; border-radius: 22px;
+    padding: 26px; box-shadow: 0 18px 44px rgba(15,23,42,0.07);
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .dl-card.primary { border-color: #10B981; }
+  .dl-tag {
+    display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em;
+    color: #0F5257; background: #ECFDF5; padding: 5px 12px; border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .dl-card h2 { font-size: 23px; font-weight: 900; color: #0F172A; }
+  .dl-card p { font-size: 14px; color: #475569; margin: 8px 0 18px; }
+  .dl-meta { font-size: 12px; font-weight: 600; color: #64748B; margin-bottom: 16px; }
+  .dl-btn {
+    display: block; text-align: center; text-decoration: none;
+    background: linear-gradient(135deg, #0F5257, #10B981); color: #FFFFFF;
+    font-size: 16px; font-weight: 800; padding: 15px 20px; border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(15,82,87,0.22);
+    transition: transform 0.15s ease;
+  }
+  .dl-btn:hover { transform: translateY(-2px); }
+
+  .section { margin-top: 56px; }
+  .section h3 {
+    font-size: 26px; font-weight: 900; letter-spacing: -0.02em;
+    text-align: center; margin-bottom: 24px;
+  }
+  .steps {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;
+  }
+  .step {
+    background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 18px; padding: 22px;
+  }
+  .step-num {
+    width: 34px; height: 34px; border-radius: 50%; background: #0F5257; color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 15px; margin-bottom: 12px;
+  }
+  .step h4 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: #475569; }
+
+  .shots {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px;
+  }
+  .shots img {
+    width: 100%; border-radius: 16px; border: 1.5px solid #E2E8F0;
+    box-shadow: 0 10px 28px rgba(15,23,42,0.08); display: block;
+  }
+
+  .note {
+    margin-top: 28px; background: #FFFBEB; border: 1.5px solid #FDE68A;
+    border-radius: 16px; padding: 16px 20px; font-size: 14px; color: #78350F;
+  }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid #E2E8F0;
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    font-size: 13px; color: #64748B;
+  }
+  footer a { color: #0F5257; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <a class="brand" href="#">
+      <img src="./assets/app_icon.png" alt="CSS Signage Logo" />
+      <span>CSS Signage</span>
+    </a>
+    <span class="badge-free">100% Free to Start</span>
+  </header>
+
+  <section class="hero">
+    <h1>Turn Any <span>Android TV</span> Into Smart Digital Signage</h1>
+    <p>Create menus, gold-rate boards, offers, and 4K promo displays on your phone and send them straight to your shop TV — with zero internet required.</p>
+    <div class="pills">
+      <span class="pill">0% Internet Needed</span>
+      <span class="pill">Plays 24/7 Offline</span>
+      <span class="pill">Wide 16:9 &amp; Tall 9:16</span>
+      <span class="pill">15-Sec Quick Price Edit</span>
+      <span class="pill">Optional Cloud Sync</span>
+    </div>
+  </section>
+
+  <section class="dl-grid">
+    <div class="dl-card primary">
+      <div>
+        <span class="dl-tag">APP 1 · ANDROID PHONE</span>
+        <h2>CSS Signage Controller</h2>
+        <p>Design templates with AI Magic, update prices in 15 seconds, and push updates to 1 or multiple TVs over local Wi-Fi or your phone's hotspot.</p>
+        <div class="dl-meta">Version 1.0.0 · Android 6.0+ · Signed APK (101.5 MB)</div>
+      </div>
+      <a class="dl-btn" href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk">
+        Download Controller APK
+      </a>
+    </div>
+
+    <div class="dl-card">
+      <div>
+        <span class="dl-tag">APP 2 · ANDROID TV &amp; FIRE TV</span>
+        <h2>CSS Signage TV Player</h2>
+        <p>Install on your shop's Android TV, Google TV, or Fire TV Stick. Saves every image, video, and font locally so it plays smoothly 24/7 offline.</p>
+        <div class="dl-meta">Version 1.0.0 · Android TV 6.0+ · Signed APK (69.2 MB)</div>
+      </div>
+      <a class="dl-btn" href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk">
+        Download TV Player APK
+      </a>
+    </div>
+  </section>
+
+  <div class="note">
+    <strong>Quick Install Tip:</strong> When opening the APK on Android, tap <strong>Settings → Allow from this source</strong> to install. On Android TV / Fire TV, you can also transfer the TV Player APK using the free <em>Send Files to TV</em> or <em>Downloader</em> app.
+  </div>
+
+  <section class="section">
+    <h3>How It Works in 3 Simple Steps</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Install Both Apps</h4>
+        <p>Put <strong>CSS Signage Controller</strong> on your Android phone and <strong>CSS Signage TV Player</strong> on your shop's Android TV.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Pick a Template or Use AI</h4>
+        <p>Choose a ready-made Wide (16:9) or Tall (9:16) menu, gold-rate, or offer template and edit prices in 15 seconds.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Tap Send to TV</h4>
+        <p>Connect over local Wi-Fi or your phone hotspot (0% internet). Your TV caches everything and plays 24/7 offline.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>App Preview</h3>
+    <div class="shots">
+      <img src="./assets/screen_1.jpg" alt="Canvas Editor" />
+      <img src="./assets/screen_2.jpg" alt="AI Magic Designer" />
+      <img src="./assets/screen_3.jpg" alt="Multi-TV Sync" />
+      <img src="./assets/screen_4.jpg" alt="Live TV Display" />
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 CSS Digital Solution · CSS Signage</span>
+    <span>
+      <a href="https://cssdigitalsolution.github.io/css-signage-privacy/">Privacy Policy</a> ·
+      <a href="https://github.com/cssdigitalsolution/css-signage-app/releases">All Releases</a> ·
+      <a href="mailto:cssdigitalsolution@gmail.com">cssdigitalsolution@gmail.com</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>

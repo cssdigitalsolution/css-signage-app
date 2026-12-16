@@ -66,13 +66,13 @@ Most shop owners already own an Android TV — yet they are still climbing on a 
 
 ## See it in the app
 
-Real animated app workflows — every step shown inside the phone & TV interface.
+Real Flutter app screens in motion — built for Android Phones &amp; Android TVs.
 
-| Pick a template or use AI | Change any price in 15 seconds |
+| Home Dashboard | Ready-Made 16:9 &amp; 9:16 Templates |
 | :---: | :---: |
-| <img src="./assets/ui_1_templates.gif" alt="Templates & AI Magic" width="100%" /> | <img src="./assets/ui_2_price.gif" alt="Quick Price Edit" width="100%" /> |
-| **Send to TVs with 0% internet** | **Plays 24/7 offline on Android TV** |
-| <img src="./assets/ui_3_sync.gif" alt="Multi-TV Local Sync" width="100%" /> | <img src="./assets/ui_4_tv.gif" alt="Live 24/7 Android TV Player" width="100%" /> |
+| <img src="./assets/ui_1_home.gif" alt="Home Dashboard" width="100%" /> | <img src="./assets/ui_2_templates.gif" alt="Templates" width="100%" /> |
+| **Quick Price Edit (15 Seconds)** | **Android TV Player (24/7 Offline)** |
+| <img src="./assets/ui_3_price.gif" alt="Quick Price Edit" width="100%" /> | <img src="./assets/ui_4_tv.gif" alt="Android TV Player" width="100%" /> |
 
 ---
 

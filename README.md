@@ -70,9 +70,9 @@ Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Sa
 
 | Free-Form Canvas Editor | AI Magic Designer |
 | :---: | :---: |
-| <img src="./assets/card_1.jpg" alt="Free-Form Canvas Editor" width="400" /> | <img src="./assets/card_2.jpg" alt="AI Magic Designer" width="400" /> |
+| <img src="./assets/card_1.jpg?v=3" alt="Free-Form Canvas Editor" width="400" /> | <img src="./assets/card_2.jpg?v=3" alt="AI Magic Designer" width="400" /> |
 | **Multi-TV Sync &amp; Screen Groups** | **24/7 Live Android TV Display** |
-| <img src="./assets/card_3.jpg" alt="Multi-TV Sync & Screen Groups" width="400" /> | <img src="./assets/card_4.jpg" alt="24/7 Live Android TV Display" width="400" /> |
+| <img src="./assets/card_3.jpg?v=3" alt="Multi-TV Sync & Screen Groups" width="400" /> | <img src="./assets/card_4.jpg?v=3" alt="24/7 Live Android TV Display" width="400" /> |
 
 ---
 

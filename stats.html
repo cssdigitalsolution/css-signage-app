@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>CSS Signage — Live Download Dashboard</title>
+<link rel="icon" href="./assets/app_icon.png" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #0B1220; color: #F8FAFC; min-height: 100vh; padding: 32px 20px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    padding-bottom: 24px; border-bottom: 1px solid #1E293B;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 44px; height: 44px; border-radius: 12px; }
+  .brand h1 { font-size: 22px; font-weight: 800; }
+  .brand p { font-size: 13px; color: #94A3B8; }
+  .btn {
+    background: #10B981; color: #052E16; border: none; border-radius: 10px;
+    padding: 10px 16px; font-weight: 800; font-size: 13px; cursor: pointer; text-decoration: none;
+  }
+  .btn:hover { background: #34D399; }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px; margin-top: 28px;
+  }
+  .card {
+    background: #111C31; border: 1px solid #1E293B; border-radius: 18px; padding: 22px;
+  }
+  .card.total { border-color: #10B981; background: linear-gradient(145deg, #0D2926, #111C31); }
+  .label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #94A3B8; }
+  .num { font-size: 44px; font-weight: 900; margin: 8px 0 4px; color: #FFFFFF; }
+  .card.total .num { color: #34D399; }
+  .sub { font-size: 13px; color: #94A3B8; }
+  h2 { font-size: 17px; font-weight: 800; margin: 34px 0 14px; color: #E2E8F0; }
+  .links {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;
+  }
+  .link-card {
+    display: flex; flex-direction: column; gap: 4px; text-decoration: none;
+    background: #111C31; border: 1px solid #1E293B; border-radius: 14px; padding: 16px;
+    color: #F8FAFC; transition: border-color 0.15s;
+  }
+  .link-card:hover { border-color: #38BDF8; }
+  .link-card strong { font-size: 15px; }
+  .link-card span { font-size: 12px; color: #94A3B8; }
+  .status { margin-top: 18px; font-size: 12px; color: #64748B; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="./assets/app_icon.png" alt="CSS Signage" />
+      <div>
+        <h1>CSS Signage — Download Dashboard</h1>
+        <p>Live GitHub Releases downloads + all store consoles in one place</p>
+      </div>
+    </div>
+    <button class="btn" onclick="loadStats()">Refresh Counts</button>
+  </header>
+
+  <div class="grid">
+    <div class="card total">
+      <div class="label">Total Direct APK Downloads</div>
+      <div class="num" id="totalCount">...</div>
+      <div class="sub">All versions combined on GitHub</div>
+    </div>
+    <div class="card">
+      <div class="label">Android Phone Controller</div>
+      <div class="num" id="controllerCount">...</div>
+      <div class="sub">CSS-Signage-Controller-release.apk</div>
+    </div>
+    <div class="card">
+      <div class="label">Android TV / Fire TV Player</div>
+      <div class="num" id="playerCount">...</div>
+      <div class="sub">CSS-Signage-TV-Player-release.apk</div>
+    </div>
+  </div>
+  <div class="status" id="statusText">Loading live counts from GitHub API...</div>
+
+  <h2>All Store &amp; Promotion Consoles (One Place)</h2>
+  <div class="links">
+    <a class="link-card" href="https://cssdigitalsolution.github.io/css-signage-app/" target="_blank">
+      <strong>Official Download Page</strong>
+      <span>One URL to share everywhere</span>
+    </a>
+    <a class="link-card" href="https://developer.apkpure.com/console" target="_blank">
+      <strong>APKPure Developer Console</strong>
+      <span>View APKPure installs &amp; status</span>
+    </a>
+    <a class="link-card" href="https://www.uptodown.dev/apps" target="_blank">
+      <strong>Uptodown Developers</strong>
+      <span>View Uptodown installs &amp; status</span>
+    </a>
+    <a class="link-card" href="https://alternativeto.net/my-submissions/" target="_blank">
+      <strong>AlternativeTo Listing</strong>
+      <span>Free alternative to Yodeck/ScreenCloud</span>
+    </a>
+    <a class="link-card" href="https://search.google.com/search-console" target="_blank">
+      <strong>Google Search Console</strong>
+      <span>Google clicks &amp; search impressions</span>
+    </a>
+    <a class="link-card" href="https://console.firebase.google.com/project/css-signage-doorbell/database" target="_blank">
+      <strong>Firebase Console</strong>
+      <span>Subscription toggle &amp; live TVs</span>
+    </a>
+  </div>
+</div>
+
+<script>
+async function loadStats() {
+  const status = document.getElementById('statusText');
+  status.textContent = 'Fetching latest download counts...';
+  try {
+    const res = await fetch('https://api.github.com/repos/cssdigitalsolution/css-signage-app/releases');
+    if (!res.ok) throw new Error('GitHub API HTTP ' + res.status);
+    const releases = await res.json();
+    let controller = 0, player = 0, other = 0;
+    for (const rel of releases) {
+      for (const asset of (rel.assets || [])) {
+        const name = (asset.name || '').toLowerCase();
+        const count = asset.download_count || 0;
+        if (name.includes('controller')) controller += count;
+        else if (name.includes('player') || name.includes('tv')) player += count;
+        else other += count;
+      }
+    }
+    const total = controller + player + other;
+    document.getElementById('controllerCount').textContent = controller.toLocaleString();
+    document.getElementById('playerCount').textContent = player.toLocaleString();
+    document.getElementById('totalCount').textContent = total.toLocaleString();
+    status.textContent = 'Updated ' + new Date().toLocaleTimeString() + ' · Releases tracked: ' + releases.length;
+  } catch (err) {
+    status.textContent = 'Could not load counts: ' + err.message;
+  }
+}
+loadStats();
+</script>
+</body>
+</html>

@@ -90,6 +90,7 @@ Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Sa
 
 <p align="center">
   <strong>Official Download Page:</strong> <a href="https://cssdigitalsolution.github.io/css-signage-app/">cssdigitalsolution.github.io/css-signage-app</a> ·
+  <strong>Community:</strong> <a href="https://www.reddit.com/r/CSSSignage/">r/CSSSignage</a> ·
   <strong>Support:</strong> <a href="mailto:cssdigitalsolution@gmail.com">cssdigitalsolution@gmail.com</a> ·
   <a href="https://cssdigitalsolution.github.io/css-signage-privacy/">Privacy Policy</a>
 </p>

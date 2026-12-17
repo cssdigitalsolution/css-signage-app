@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cssdigitalsolution.github.io/css-signage-app/sitemap.xml

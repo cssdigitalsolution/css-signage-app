@@ -26,6 +26,8 @@
   <img src="https://img.shields.io/badge/Android%20TV%20%2F%20Fire%20TV-Supported-0F5257?style=flat-square" alt="Android TV & Fire TV" />
   <img src="https://img.shields.io/badge/Offline%20Mode-0%25%20Internet-F59E0B?style=flat-square" alt="0% Internet" />
   <img src="https://img.shields.io/badge/Launch-Free%20to%20Start-10B981?style=flat-square" alt="Free to Start" />
+  <img src="https://img.shields.io/github/downloads/cssdigitalsolution/css-signage-app/total?style=flat-square&color=0F5257&label=Downloads" alt="Total downloads" />
+  <img src="https://img.shields.io/github/stars/cssdigitalsolution/css-signage-app?style=flat-square&color=F59E0B" alt="GitHub stars" />
 </p>
 
 <p align="center">
@@ -85,6 +87,40 @@ Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Sa
 1. **Install on Android Phone:** Download [CSS-Signage-Controller-release.apk](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk)
 2. **Install on Android TV / Fire TV:** Download [CSS-Signage-TV-Player-release.apk](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)
 3. **Connect & Broadcast:** Put your phone and TV on the same Wi-Fi (or turn on your phone's hotspot), pick a template, and tap **Send to TV**.
+
+---
+
+## FAQ
+
+**Does CSS Signage need internet?**
+No. The phone sends content to the TV over your shop's local Wi-Fi or your phone's own mobile hotspot. Internet is only needed for the optional Google Drive cloud sync.
+
+**Which TVs does it work on?**
+Any Android TV, Google TV or Amazon Fire TV / Fire TV Stick running Android 6.0 or newer. Got a non-smart TV? Plug in a Fire TV Stick or an Android TV box.
+
+**Is it really free?**
+Yes, it's free to start, with no per-screen monthly fee.
+
+**Can I control more than one TV?**
+Yes. Group several TVs and update them all from one phone. Use Google Drive sync to update screens in other branches.
+
+**What can I show?**
+Restaurant and café menu boards, daily gold & silver rate boards for jewellers, offers, price lists, promo images and 4K videos, in landscape (16:9) or portrait (9:16).
+
+**What happens if Wi-Fi goes down?**
+The TV keeps playing. Every image, video and font is saved on the TV itself, so the screen never goes blank.
+
+**Does the TV start the display by itself after a power cut?**
+Yes. The TV Player starts automatically when the TV boots.
+
+---
+
+## Help CSS Signage grow ⭐
+
+- **Star this repo.** It helps other shop owners find it.
+- **Share it** with one restaurant, jeweller, salon or shop that still uses a pen drive.
+- **Request a feature or report a bug:** [open an issue](https://github.com/cssdigitalsolution/css-signage-app/issues/new/choose).
+- **Using it in your shop?** Send a photo of your screen to cssdigitalsolution@gmail.com and we may feature it here.
 
 ---
 

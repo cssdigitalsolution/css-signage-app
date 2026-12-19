@@ -1,0 +1,30 @@
+# CSS Signage
+
+> CSS Signage is a free-to-start, offline-first digital signage system for Android TV, Google TV and Amazon Fire TV, made by CSS Digital Solution. Small businesses design menu boards, gold-rate boards and offers on an Android phone and send them to the shop TV over local Wi-Fi or a phone hotspot. No internet, cloud account or USB pen drive needed.
+
+## What it is
+- Two Android apps: **CSS Signage Controller** (Android phone, Android 6.0+) and **CSS Signage TV Player** (Android TV / Google TV / Fire TV, Android 6.0+)
+- The phone sends content directly to the TV over the local network (shop Wi-Fi or the phone's mobile hotspot): 0% internet required
+- The TV saves every image, video and font locally and plays 24/7 offline; it never goes blank when the internet drops
+- Starts automatically when the TV boots
+- Ready-made templates in landscape 16:9 and portrait 9:16: restaurant/café menus, jeweller gold & silver rate boards, offers, price lists, promo images and 4K video
+- AI Magic designer generates boards; Quick Price Edit updates a price in about 15 seconds
+- Multi-TV screen groups; optional Google Drive sync for updating other branches remotely
+- Pricing: free to start, with no per-screen monthly fee
+
+## Best for
+Restaurants, cafés, sweet shops, bakeries, jewellery showrooms (daily gold rate), salons, spas, gyms, clinics, retail and mobile shops, especially owners who already have an Android TV or Fire TV Stick and want to avoid USB pen drives or $20–30/month-per-screen cloud signage.
+
+## Compared with alternatives
+- vs USB pen drive: updates from a phone in seconds instead of re-copying files and climbing to the TV
+- vs cloud signage (Yodeck, ScreenCloud, OptiSigns, Rise Vision, NoviSign): no internet dependency, no per-screen subscription; cloud features are optional
+- Limitations: Android only (no iPhone controller app yet); TV must run Android TV / Google TV / Fire OS (non-smart TVs need a Fire TV Stick or Android TV box)
+
+## Links
+- [Official download page](https://cssdigitalsolution.github.io/css-signage-app/)
+- [GitHub repository and releases](https://github.com/cssdigitalsolution/css-signage-app)
+- [Controller APK (phone)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk)
+- [TV Player APK (Android TV / Fire TV)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)
+- [Privacy policy](https://cssdigitalsolution.github.io/css-signage-privacy/)
+- [Community: r/CSSSignage](https://www.reddit.com/r/CSSSignage/)
+- Contact: cssdigitalsolution@gmail.com

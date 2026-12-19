@@ -1,0 +1,20 @@
+name: 💡 Feature request
+description: Suggest something that would make CSS Signage better for your shop
+labels: ["enhancement"]
+body:
+  - type: input
+    id: business
+    attributes:
+      label: What kind of business do you use it for?
+      placeholder: e.g. restaurant, jeweller, salon, gym
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like CSS Signage to do?
+      placeholder: e.g. show a different menu at breakfast and lunch automatically
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it help you?

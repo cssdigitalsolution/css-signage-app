@@ -145,6 +145,25 @@
     margin-top: 28px; background: #FFFBEB; border: 1.5px solid #FDE68A;
     border-radius: 16px; padding: 16px 20px; font-size: 14px; color: #78350F;
   }
+  .share {
+    margin-top: 28px; text-align: center; background: #F0FDF4; border: 1.5px solid #BBF7D0;
+    border-radius: 18px; padding: 20px;
+  }
+  .share p { font-size: 15px; font-weight: 700; color: #14532D; margin-bottom: 12px; }
+  .share-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .share-btn {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none; cursor: pointer;
+    background: #25D366; color: #fff; border: 0; font: inherit; font-size: 14px; font-weight: 800;
+    padding: 11px 18px; border-radius: 999px; box-shadow: 0 8px 18px rgba(37,211,102,0.25);
+  }
+  .share-btn.alt { background: #FFFFFF; color: #0F5257; border: 1.5px solid #A7F3D0; box-shadow: none; }
+  .faq { max-width: 760px; margin: 0 auto; }
+  .faq details {
+    background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px;
+    padding: 14px 18px; margin-bottom: 10px;
+  }
+  .faq summary { font-weight: 800; font-size: 15px; cursor: pointer; color: #0F172A; }
+  .faq details p { font-size: 14px; color: #475569; margin-top: 8px; }
   footer {
     margin-top: 56px; padding-top: 24px; border-top: 1px solid #E2E8F0;
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
@@ -210,6 +229,16 @@
     <strong>Quick Install Tip:</strong> When opening the APK on Android, tap <strong>Settings → Allow from this source</strong> to install. On Android TV / Fire TV, you can also transfer the TV Player APK using the free <em>Send Files to TV</em> or <em>Downloader</em> app.
   </div>
 
+  <div class="share">
+    <p>Know a shop still using a pen drive? Share CSS Signage with them 👇</p>
+    <div class="share-btns">
+      <a class="share-btn" data-lang="en" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="share-btn" data-lang="mr" target="_blank" rel="noopener">WhatsApp (मराठी)</a>
+      <a class="share-btn" data-lang="hi" target="_blank" rel="noopener">WhatsApp (हिंदी)</a>
+      <button class="share-btn alt" id="copy-link" type="button">Copy link</button>
+    </div>
+  </div>
+
   <section class="section">
     <h3>How It Works in 3 Simple Steps</h3>
     <div class="steps">
@@ -241,6 +270,19 @@
     </div>
   </section>
 
+  <section class="section" id="faq">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq">
+      <details open><summary>Does CSS Signage need internet?</summary><p>No. Your phone sends content to the TV over your shop's local Wi-Fi or your phone's own mobile hotspot. Internet is only needed for the optional Google Drive cloud sync.</p></details>
+      <details><summary>Which TVs does it work on?</summary><p>Any Android TV, Google TV or Amazon Fire TV / Fire TV Stick running Android 6.0 or newer. For a non-smart TV, plug in a Fire TV Stick or Android TV box.</p></details>
+      <details><summary>Is CSS Signage free?</summary><p>Yes, it's free to start, with no per-screen monthly fee.</p></details>
+      <details><summary>Can I control more than one TV?</summary><p>Yes. Group several TVs and update them all from one phone. Use optional Google Drive sync to update screens in other branches.</p></details>
+      <details><summary>What can I show on the TV?</summary><p>Restaurant and café menu boards, daily gold and silver rate boards for jewellers, offers, price lists, promo images and 4K videos, in landscape 16:9 or portrait 9:16.</p></details>
+      <details><summary>What happens if the Wi-Fi goes down?</summary><p>The TV keeps playing. Every image, video and font is saved on the TV, so the screen never goes blank, and it starts automatically when the TV turns on.</p></details>
+      <details><summary>Is there an iPhone app?</summary><p>Not yet. The controller app is for Android phones (Android 6.0+).</p></details>
+    </div>
+  </section>
+
   <footer>
     <span>© 2026 CSS Digital Solution · CSS Signage</span>
     <span>
@@ -250,5 +292,40 @@
     </span>
   </footer>
 </div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Does CSS Signage need internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your phone sends content to the TV over your shop's local Wi-Fi or your phone's own mobile hotspot. Internet is only needed for the optional Google Drive cloud sync."}},
+    {"@type": "Question", "name": "Which TVs does CSS Signage work on?", "acceptedAnswer": {"@type": "Answer", "text": "Any Android TV, Google TV or Amazon Fire TV / Fire TV Stick running Android 6.0 or newer. For a non-smart TV, plug in a Fire TV Stick or Android TV box."}},
+    {"@type": "Question", "name": "Is CSS Signage free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it's free to start, with no per-screen monthly fee."}},
+    {"@type": "Question", "name": "Can I control more than one TV?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Group several TVs and update them all from one phone. Use optional Google Drive sync to update screens in other branches."}},
+    {"@type": "Question", "name": "What can I show on the TV?", "acceptedAnswer": {"@type": "Answer", "text": "Restaurant and café menu boards, daily gold and silver rate boards for jewellers, offers, price lists, promo images and 4K videos, in landscape 16:9 or portrait 9:16."}},
+    {"@type": "Question", "name": "What happens if the Wi-Fi goes down?", "acceptedAnswer": {"@type": "Answer", "text": "The TV keeps playing. Every image, video and font is saved on the TV, so the screen never goes blank, and it starts automatically when the TV turns on."}},
+    {"@type": "Question", "name": "Is there an iPhone app?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. The controller app is for Android phones (Android 6.0+)."}}
+  ]
+}
+</script>
+<script>
+  (function () {
+    var url = 'https://cssdigitalsolution.github.io/css-signage-app/?ref=wa';
+    var msgs = {
+      en: '📺 Change your shop TV from your phone in 15 seconds — no pen drive, no internet. Free to start: ',
+      mr: '📺 तुमच्या दुकानातील TV आता मोबाईलवरून 15 सेकंदात बदला — पेन ड्राइव्ह नाही, इंटरनेट नाही. सुरुवातीला मोफत: ',
+      hi: '📺 अपनी दुकान का TV अब मोबाइल से 15 सेकंड में बदलें — पेन ड्राइव नहीं, इंटरनेट नहीं. शुरुआत में फ़्री: '
+    };
+    document.querySelectorAll('.share-btn[data-lang]').forEach(function (a) {
+      a.href = 'https://wa.me/?text=' + encodeURIComponent(msgs[a.dataset.lang] + url);
+    });
+    var copy = document.getElementById('copy-link');
+    copy.addEventListener('click', function () {
+      navigator.clipboard.writeText(url.replace('?ref=wa', '')).then(function () {
+        copy.textContent = 'Copied ✓';
+        setTimeout(function () { copy.textContent = 'Copy link'; }, 2000);
+      });
+    });
+  })();
+</script>
 </body>
 </html>

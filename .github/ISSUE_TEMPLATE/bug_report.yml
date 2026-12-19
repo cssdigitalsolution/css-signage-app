@@ -1,0 +1,34 @@
+name: 🐞 Bug report
+description: Something isn't working on your phone or TV
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - Controller (phone)
+        - TV Player (Android TV / Fire TV)
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: devices
+    attributes:
+      label: Phone and TV model
+      placeholder: e.g. Redmi Note 12 + Fire TV Stick 4K
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: 1. Open... 2. Tap... 3. See...
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video (optional)

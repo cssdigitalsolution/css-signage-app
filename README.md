@@ -88,6 +88,8 @@ Real app capabilities — built for Cafés, Restaurants, Jewellery Showrooms, Sa
 2. **Install on Android TV / Fire TV:** Download [CSS-Signage-TV-Player-release.apk](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)
 3. **Connect & Broadcast:** Put your phone and TV on the same Wi-Fi (or turn on your phone's hotspot), pick a template, and tap **Send to TV**.
 
+**Also available on verified APK stores:** [Uptodown (Controller)](https://css-signage.en.uptodown.com/android) · [Uptodown (TV Player)](https://css-signage-player.en.uptodown.com/android) · [itch.io](https://cssdigitalsolution.itch.io/css-signage)
+
 ---
 
 ## FAQ

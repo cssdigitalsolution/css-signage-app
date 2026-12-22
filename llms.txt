@@ -26,8 +26,11 @@ Restaurants, cafés, sweet shops, bakeries, jewellery showrooms (daily gold rate
 - [Gold & silver rate display app for jewellery showrooms (Android TV & Fire TV)](https://cssdigitalsolution.github.io/css-signage-app/gold-rate-board-android-tv.html)
 - [Digital menu board app for restaurants & cafés (Android TV & Fire TV)](https://cssdigitalsolution.github.io/css-signage-app/restaurant-menu-board-android-tv.html)
 - [GitHub repository and releases](https://github.com/cssdigitalsolution/css-signage-app)
-- [Controller APK (phone)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk)
-- [TV Player APK (Android TV / Fire TV)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)
+- [Controller APK (phone, GitHub)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk)
+- [TV Player APK (Android TV / Fire TV, GitHub)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)
+- [Uptodown — CSS Signage (Controller)](https://css-signage.en.uptodown.com/android)
+- [Uptodown — CSS Signage Player (TV)](https://css-signage-player.en.uptodown.com/android)
+- [itch.io — CSS Signage](https://cssdigitalsolution.itch.io/css-signage)
 - [Privacy policy](https://cssdigitalsolution.github.io/css-signage-privacy/)
 - [Community: r/CSSSignage](https://www.reddit.com/r/CSSSignage/)
 - Contact: cssdigitalsolution@gmail.com

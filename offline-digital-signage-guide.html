@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Free Offline Digital Signage for Android TV &amp; Fire TV — Guide &amp; Comparison (2026) | CSS Signage</title>
+<meta name="description" content="How to turn any Android TV, Google TV, or Amazon Fire TV into a free offline menu board or shop display without a USB pen drive or $25/month cloud signage fees. Compare USB vs Yodeck/ScreenCloud/OptiSigns vs CSS Signage." />
+<link rel="canonical" href="https://cssdigitalsolution.github.io/css-signage-app/offline-digital-signage-guide.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="CSS Signage" />
+<meta property="og:url" content="https://cssdigitalsolution.github.io/css-signage-app/offline-digital-signage-guide.html" />
+<meta property="og:title" content="Free Offline Digital Signage for Android TV &amp; Fire TV — Guide &amp; Comparison" />
+<meta property="og:description" content="Turn any Android TV or Fire TV into a 24/7 offline menu board, gold-rate board, or shop promo display controlled from your phone — 0% internet required." />
+<meta property="og:image" content="https://cssdigitalsolution.github.io/css-signage-app/assets/hero-banner.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Turn an Android TV or Fire TV Into Free Offline Digital Signage",
+  "description": "Set up a 24/7 offline digital menu board, gold-rate board, or offer screen on Android TV or Fire TV controlled from your Android phone with zero internet.",
+  "totalTime": "PT5M",
+  "tool": [
+    {"@type": "HowToTool", "name": "Android phone (Android 6.0+)"},
+    {"@type": "HowToTool", "name": "Android TV, Google TV, or Amazon Fire TV / Fire TV Stick"}
+  ],
+  "step": [
+    {"@type": "HowToStep", "name": "Install CSS Signage Controller on your phone", "text": "Download and install the CSS Signage Controller APK on your Android phone."},
+    {"@type": "HowToStep", "name": "Install CSS Signage TV Player on your TV", "text": "Install the CSS Signage TV Player APK on your Android TV, Google TV, or Fire TV Stick."},
+    {"@type": "HowToStep", "name": "Pick a template and edit prices", "text": "Choose a ready-made 16:9 or 9:16 menu, gold-rate, or offer template (or generate one with AI Magic) and edit prices in 15 seconds."},
+    {"@type": "HowToStep", "name": "Send to TV over local Wi-Fi or phone hotspot", "text": "Connect phone and TV to the same local Wi-Fi or your phone's hotspot (0% internet needed) and tap Send to TV. The TV caches everything locally and plays 24/7 offline."}
+  ]
+}
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #F4FAF8 0%, #FFFFFF 45%, #F8FAFC 100%);
+    color: #0F172A; line-height: 1.65;
+  }
+  .container { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 20px; border-bottom: 1px solid #E2E8F0;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 12px;
+    font-weight: 900; font-size: 20px; color: #0F5257; text-decoration: none;
+  }
+  .brand img { width: 38px; height: 38px; border-radius: 10px; }
+  .cta-top {
+    text-decoration: none; background: #0F5257; color: #fff;
+    font-size: 13px; font-weight: 800; padding: 8px 16px; border-radius: 999px;
+  }
+  article { margin-top: 36px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.06em;
+    color: #047857; background: #D1FAE5; padding: 5px 12px; border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: clamp(28px, 4.5vw, 42px); font-weight: 900; line-height: 1.15; letter-spacing: -0.03em; }
+  .lead { font-size: 18px; color: #475569; margin-top: 14px; }
+  h2 { font-size: 24px; font-weight: 900; margin: 36px 0 12px; color: #0F172A; letter-spacing: -0.02em; }
+  p { margin-bottom: 14px; color: #334155; }
+  ul, ol { margin: 0 0 16px 22px; color: #334155; }
+  li { margin-bottom: 8px; }
+  .table-wrap { overflow-x: auto; margin: 20px 0 28px; }
+  table {
+    width: 100%; border-collapse: collapse; background: #fff;
+    border: 1.5px solid #E2E8F0; border-radius: 14px; overflow: hidden; font-size: 14px;
+  }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #E2E8F0; }
+  th { background: #F1F5F9; font-weight: 800; color: #0F172A; }
+  td.win { background: #ECFDF5; font-weight: 700; color: #065F46; }
+  .callout {
+    background: #F0FDF4; border: 1.5px solid #BBF7D0; border-radius: 18px;
+    padding: 24px; margin: 32px 0; text-align: center;
+  }
+  .callout h3 { font-size: 21px; font-weight: 900; color: #14532D; margin-bottom: 8px; }
+  .callout p { color: #166534; margin-bottom: 16px; }
+  .btn {
+    display: inline-block; text-decoration: none;
+    background: linear-gradient(135deg, #0F5257, #10B981); color: #fff;
+    font-weight: 800; padding: 13px 24px; border-radius: 12px;
+  }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid #E2E8F0;
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    font-size: 13px; color: #64748B;
+  }
+  footer a { color: #0F5257; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <a class="brand" href="./">
+      <img src="./assets/app_icon.png" alt="CSS Signage Logo" />
+      <span>CSS Signage</span>
+    </a>
+    <a class="cta-top" href="./">Download Free</a>
+  </header>
+
+  <article>
+    <span class="eyebrow">GUIDE &amp; COMPARISON · 2026</span>
+    <h1>How to Turn Any Android TV or Fire TV Into Free Offline Digital Signage (No USB, No Internet)</h1>
+    <p class="lead">
+      <strong>CSS Signage</strong> is a free-to-start, 100% offline digital signage system for Android TV, Google TV, and Amazon Fire TV, controlled directly from an Android phone over local Wi-Fi or a mobile hotspot — with zero internet and no per-screen monthly subscription.
+    </p>
+
+    <h2>Why small shops look for an offline alternative to USB sticks and cloud signage</h2>
+    <p>
+      Most restaurants, cafés, jewellers, salons, gyms, and retail stores already have a smart TV on the wall. Traditionally, they face two frustrating options:
+    </p>
+    <ul>
+      <li><strong>USB pen drive:</strong> Every time a dish price, daily gold rate, or festival offer changes, someone has to design an image on a laptop, copy it to a USB stick, climb on a chair, and plug it into the TV.</li>
+      <li><strong>Cloud digital signage (Yodeck, ScreenCloud, OptiSigns, Rise Vision, NoviSign):</strong> Built for large chains with recurring fees ($10–$30/screen/month), web portals, and cloud accounts — and screens can fail to update or show errors when shop internet drops.</li>
+    </ul>
+
+    <h2>Comparison: USB Pen Drive vs Cloud Signage vs CSS Signage</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>USB Pen Drive</th>
+            <th>Cloud Signage (Yodeck / ScreenCloud / OptiSigns)</th>
+            <th>CSS Signage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Internet required</strong></td>
+            <td>No</td>
+            <td>Yes (cloud dashboard)</td>
+            <td class="win">0% internet (local Wi-Fi or phone hotspot)</td>
+          </tr>
+          <tr>
+            <td><strong>Monthly per-screen fee</strong></td>
+            <td>Free</td>
+            <td>$10–$30 / screen / month</td>
+            <td class="win">Free to start (no per-screen monthly fee)</td>
+          </tr>
+          <tr>
+            <td><strong>Time to update a price</strong></td>
+            <td>10–15 min (laptop + USB + chair)</td>
+            <td>3–5 min (web browser login)</td>
+            <td class="win">15 seconds from your Android phone</td>
+          </tr>
+          <tr>
+            <td><strong>Plays 24/7 if Wi-Fi drops</strong></td>
+            <td>Yes</td>
+            <td>Depends on cache / plan</td>
+            <td class="win">Yes — full local TV cache + auto-start on boot</td>
+          </tr>
+          <tr>
+            <td><strong>Landscape 16:9 &amp; Portrait 9:16</strong></td>
+            <td>Manual video/image export</td>
+            <td>Yes</td>
+            <td class="win">Built-in 16:9 &amp; 9:16 templates + AI Magic</td>
+          </tr>
+          <tr>
+            <td><strong>Multi-TV &amp; remote branch sync</strong></td>
+            <td>No</td>
+            <td>Yes (paid per screen)</td>
+            <td class="win">Multi-TV groups + optional Google Drive sync</td>
+          </tr>
+          <tr>
+            <td><strong>Supported hardware</strong></td>
+            <td>Any TV with USB</td>
+            <td>Raspberry Pi / Android / Fire TV</td>
+            <td class="win">Android TV, Google TV, Fire TV / Fire TV Stick (6.0+)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How to set up CSS Signage in 5 minutes</h2>
+    <ol>
+      <li><strong>Install CSS Signage Controller</strong> on your Android phone (Android 6.0+).</li>
+      <li><strong>Install CSS Signage TV Player</strong> on your shop's Android TV, Google TV, or Amazon Fire TV Stick. (Non-smart TVs work with an inexpensive Fire TV Stick or Android TV box.)</li>
+      <li><strong>Pick a template or use AI Magic:</strong> Choose a landscape (16:9) or portrait (9:16) template for restaurant menus, daily gold &amp; silver rates, salon services, or promo offers, and edit prices in 15 seconds.</li>
+      <li><strong>Tap Send to TV:</strong> Put your phone and TV on the same local Wi-Fi — or turn on your phone's hotspot with 0% internet. The TV downloads every image, 4K video, and font locally and plays 24/7 offline.</li>
+    </ol>
+
+    <h2>Who CSS Signage is built for</h2>
+    <ul>
+      <li><strong>Jewellery showrooms:</strong> Update daily 22K / 24K gold and silver rate boards in 15 seconds.</li>
+      <li><strong>Restaurants, cafés, sweet shops &amp; bakeries:</strong> Digital menu boards and daily specials without reprinting or climbing to the TV.</li>
+      <li><strong>Salons, spas, gyms &amp; clinics:</strong> Service price lists, membership offers, and waiting-room displays.</li>
+      <li><strong>Retail &amp; mobile shops:</strong> Festival sale banners and 4K product promo videos.</li>
+    </ul>
+
+    <h2>Honest limitations</h2>
+    <ul>
+      <li><strong>Android phone required for control:</strong> The controller app is currently Android-only (no iPhone/iOS controller app yet).</li>
+      <li><strong>Android TV / Fire TV required on the display:</strong> Standard non-smart TVs need a Fire TV Stick or Android TV box.</li>
+    </ul>
+
+    <div class="callout">
+      <h3>Ready to ditch the USB pen drive?</h3>
+      <p>Download both apps free to start and test on your shop TV in 5 minutes.</p>
+      <a class="btn" href="./">Download CSS Signage (Phone + TV)</a>
+    </div>
+  </article>
+
+  <footer>
+    <span>© 2026 CSS Digital Solution · CSS Signage</span>
+    <span>
+      <a href="./">Download Page</a> ·
+      <a href="https://github.com/cssdigitalsolution/css-signage-app">GitHub</a> ·
+      <a href="https://www.reddit.com/r/CSSSignage/">r/CSSSignage</a> ·
+      <a href="mailto:cssdigitalsolution@gmail.com">cssdigitalsolution@gmail.com</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>

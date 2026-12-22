@@ -22,6 +22,7 @@ Restaurants, cafés, sweet shops, bakeries, jewellery showrooms (daily gold rate
 
 ## Links
 - [Official download page](https://cssdigitalsolution.github.io/css-signage-app/)
+- [Offline digital signage guide & comparison (USB vs Cloud vs CSS Signage)](https://cssdigitalsolution.github.io/css-signage-app/offline-digital-signage-guide.html)
 - [GitHub repository and releases](https://github.com/cssdigitalsolution/css-signage-app)
 - [Controller APK (phone)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk)
 - [TV Player APK (Android TV / Fire TV)](https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk)

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CSS Signage — दुकानातील TV मोबाईलवरून बदला | दुकान का TV मोबाइल से बदलें (0% Internet)</title>
+<meta name="description" content="तुमच्या दुकानातील Android TV किंवा Fire TV वर मेनू, सोन्याचा भाव आणि ऑफर मोबाईलवरून 15 सेकंदात बदला — इंटरनेटशिवाय. अपनी दुकान का TV मोबाइल से 15 सेकंड में बदलें — बिना पेन ड्राइव, बिना इंटरनेट." />
+<link rel="canonical" href="https://cssdigitalsolution.github.io/css-signage-app/marathi-hindi.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CSS Signage" />
+<meta property="og:url" content="https://cssdigitalsolution.github.io/css-signage-app/marathi-hindi.html" />
+<meta property="og:title" content="दुकानातील TV मोबाईलवरून बदला | दुकान का TV मोबाइल से बदलें — CSS Signage" />
+<meta property="og:description" content="पेन ड्राइव्ह नाही, इंटरनेट नाही. Android TV / Fire TV वर मेनू, गोल्ड रेट आणि ऑफर 15 सेकंदात अपडेट करा — सुरुवातीला मोफत." />
+<meta property="og:image" content="https://cssdigitalsolution.github.io/css-signage-app/assets/hero-banner.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif; background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 45%, #F8FAFC 100%); color: #0F172A; line-height: 1.65; }
+  .container { max-width: 880px; margin: 0 auto; padding: 26px 20px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid #E2E8F0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 20px; color: #0F5257; text-decoration: none; }
+  .brand img { width: 38px; height: 38px; border-radius: 10px; }
+  .lang-switch { display: flex; gap: 8px; }
+  .lang-btn {
+    border: 1.5px solid #A7F3D0; background: #fff; color: #0F5257; font: inherit;
+    font-size: 13px; font-weight: 800; padding: 7px 14px; border-radius: 999px; cursor: pointer;
+    text-decoration: none;
+  }
+  .lang-btn.active { background: #0F5257; color: #fff; border-color: #0F5257; }
+  .hero { text-align: center; padding: 36px 0 24px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 800; color: #047857; background: #D1FAE5; border: 1px solid #6EE7B7; padding: 5px 14px; border-radius: 999px; margin-bottom: 14px; }
+  h1 { font-size: clamp(26px, 4.5vw, 42px); font-weight: 900; line-height: 1.2; color: #0F172A; }
+  h1 span { color: #0F5257; }
+  .lead { font-size: 17px; color: #475569; max-width: 660px; margin: 14px auto 0; }
+  .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+  .pill { font-size: 13px; font-weight: 700; color: #0F5257; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 6px 13px; border-radius: 999px; }
+  .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; margin-top: 28px; }
+  .dl-card { background: #fff; border: 2px solid #E2E8F0; border-radius: 20px; padding: 22px; box-shadow: 0 14px 36px rgba(15,23,42,0.06); display: flex; flex-direction: column; justify-content: space-between; }
+  .dl-card.primary { border-color: #10B981; }
+  .dl-card h2 { font-size: 20px; font-weight: 900; margin-bottom: 8px; }
+  .dl-card p { font-size: 14px; color: #475569; margin-bottom: 16px; }
+  .dl-btn { display: block; text-align: center; text-decoration: none; background: linear-gradient(135deg, #0F5257, #10B981); color: #fff; font-weight: 800; padding: 14px 18px; border-radius: 12px; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 32px; }
+  .step { background: #fff; border: 1.5px solid #E2E8F0; border-radius: 16px; padding: 18px; }
+  .step h3 { font-size: 16px; font-weight: 800; color: #0F5257; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: #475569; }
+  .share { margin-top: 28px; text-align: center; background: #F0FDF4; border: 1.5px solid #BBF7D0; border-radius: 18px; padding: 20px; }
+  .share p { font-weight: 800; color: #14532D; margin-bottom: 12px; }
+  .wa-btn { display: inline-block; text-decoration: none; background: #25D366; color: #fff; font-weight: 800; padding: 11px 20px; border-radius: 999px; margin: 4px; }
+  .divider { margin: 48px 0 36px; border: 0; border-top: 2px dashed #CBD5E1; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #E2E8F0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #64748B; }
+  footer a { color: #0F5257; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <a class="brand" href="./"><img src="./assets/app_icon.png" alt="CSS Signage" /><span>CSS Signage</span></a>
+    <div class="lang-switch">
+      <a class="lang-btn active" href="#marathi">मराठी</a>
+      <a class="lang-btn" href="#hindi">हिंदी</a>
+      <a class="lang-btn" href="./">English</a>
+    </div>
+  </header>
+
+  <!-- MARATHI SECTION -->
+  <section id="marathi" class="hero">
+    <span class="badge">सुरुवातीला 100% मोफत · 0% इंटरनेट</span>
+    <h1>तुमच्या दुकानातील <span>Android TV</span> आता मोबाईलवरून बदला!</h1>
+    <p class="lead">
+      पेन ड्राइव्हची गरज नाही, लॅपटॉप नाही आणि इंटरनेटही नाही. ज्वेलर्स (सोन्या-चांदीचा भाव), हॉटेल/कॅफे मेनू, सलून, जिम आणि दुकानांसाठी खास तयार केलेले अ‍ॅप.
+    </p>
+    <div class="pills">
+      <span class="pill">0% इंटरनेट लागते</span>
+      <span class="pill">15 सेकंदात भाव बदला</span>
+      <span class="pill">24 तास ऑफलाईन चालते</span>
+      <span class="pill">16:9 आणि 9:16 टेम्पलेट्स</span>
+    </div>
+
+    <div class="dl-grid">
+      <div class="dl-card primary">
+        <div>
+          <h2>1. मोबाईल अ‍ॅप (Controller)</h2>
+          <p>तुमच्या Android फोनवर इन्स्टॉल करा. मेनू, सोन्याचा भाव किंवा ऑफर तयार करा आणि 15 सेकंदात TV वर पाठवा.</p>
+        </div>
+        <a class="dl-btn" href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk">Controller APK डाउनलोड करा</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h2>2. TV अ‍ॅप (TV Player)</h2>
+          <p>तुमच्या दुकानातील Android TV, Google TV किंवा Fire TV Stick वर इन्स्टॉल करा. इंटरनेट बंद पडले तरी TV 24 तास चालतो.</p>
+        </div>
+        <a class="dl-btn" href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk">TV Player APK डाउनलोड करा</a>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step"><h3>1. दोन्ही अ‍ॅप इन्स्टॉल करा</h3><p>फोनवर Controller आणि दुकानातील Android TV / Fire TV वर TV Player इन्स्टॉल करा.</p></div>
+      <div class="step"><h3>2. टेम्पलेट निवडा</h3><p>मेनू, गोल्ड रेट किंवा ऑफरचे रेडीमेड टेम्पलेट निवडा किंवा AI Magic ने बनवा.</p></div>
+      <div class="step"><h3>3. Send to TV दाबा</h3><p>फक्त Wi-Fi किंवा मोबाईल हॉटस्पॉट जोडा (0% इंटरनेट) — TV वर लगेच दिसेल!</p></div>
+    </div>
+
+    <div class="share">
+      <p>तुमच्या ओळखीच्या दुकानदार मित्राला WhatsApp वर पाठवा 👇</p>
+      <a class="wa-btn" href="https://wa.me/?text=%F0%9F%93%BA%20%E0%A4%A4%E0%A5%81%E0%A4%AE%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2%20TV%20%E0%A4%86%E0%A4%A4%E0%A4%BE%20%E0%A4%AE%E0%A5%8B%E0%A4%AC%E0%A4%BE%E0%A4%88%E0%A4%B2%E0%A4%B5%E0%A4%B0%E0%A5%82%E0%A4%A8%2015%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A4%82%E0%A4%A6%E0%A4%BE%E0%A4%A4%20%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A4%BE%20%E2%80%94%20%E0%A4%AA%E0%A5%87%E0%A4%A8%20%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%8D%E0%A4%B9%20%E0%A4%A8%E0%A4%BE%E0%A4%B9%E0%A5%80%2C%20%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A4%A8%E0%A5%87%E0%A4%9F%20%E0%A4%A8%E0%A4%BE%E0%A4%B9%E0%A5%80.%20%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2%E0%A4%BE%20%E0%A4%AE%E0%A5%8B%E0%A4%AB%E0%A4%A4%3A%20https%3A%2F%2Fcssdigitalsolution.github.io%2Fcss-signage-app%2Fmarathi-hindi.html" target="_blank" rel="noopener">WhatsApp वर शेअर करा (मराठी)</a>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- HINDI SECTION -->
+  <section id="hindi" class="hero">
+    <span class="badge">शुरुआत में 100% फ़्री · 0% इंटरनेट</span>
+    <h1>अपनी दुकान का <span>Android TV</span> अब मोबाइल से बदलें!</h1>
+    <p class="lead">
+      पेन ड्राइव की ज़रूरत नहीं, लैपटॉप नहीं और इंटरनेट भी नहीं। ज्वेलर्स (गोल्ड/सिल्वर रेट), रेस्टोरेंट/कैफ़े मेनू, सैलून, जिम और दुकानों के लिए सबसे आसान ऐप।
+    </p>
+    <div class="pills">
+      <span class="pill">0% इंटरनेट ज़रूरी</span>
+      <span class="pill">15 सेकंड में रेट अपडेट</span>
+      <span class="pill">24 घंटे ऑफ़लाइन चलता है</span>
+      <span class="pill">16:9 और 9:16 टेम्पलेट्स</span>
+    </div>
+
+    <div class="dl-grid">
+      <div class="dl-card primary">
+        <div>
+          <h2>1. मोबाइल ऐप (Controller)</h2>
+          <p>अपने Android फ़ोन में इंस्टॉल करें। मेनू, गोल्ड रेट या ऑफ़र बनाएं और 15 सेकंड में TV पर भेजें।</p>
+        </div>
+        <a class="dl-btn" href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-Controller-release.apk">Controller APK डाउनलोड करें</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h2>2. TV ऐप (TV Player)</h2>
+          <p>अपनी दुकान के Android TV, Google TV या Fire TV Stick में इंस्टॉल करें। इंटरनेट बंद होने पर भी 24 घंटे बिना रुके चलता है।</p>
+        </div>
+        <a class="dl-btn" href="https://github.com/cssdigitalsolution/css-signage-app/releases/latest/download/CSS-Signage-TV-Player-release.apk">TV Player APK डाउनलोड करें</a>
+      </div>
+    </div>
+
+    <div class="share">
+      <p>अपने दुकानदार दोस्त को WhatsApp पर भेजें 👇</p>
+      <a class="wa-btn" href="https://wa.me/?text=%F0%9F%93%BA%20%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%80%20%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20TV%20%E0%A4%85%E0%A4%AC%20%E0%A4%AE%E0%A5%8B%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%B2%20%E0%A4%B8%E0%A5%87%2015%20%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A4%82%E0%A4%A1%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AC%E0%A4%A6%E0%A4%B2%E0%A5%87%E0%A4%82%20%E2%80%94%20%E0%A4%AA%E0%A5%87%E0%A4%A8%20%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%2C%20%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A4%A8%E0%A5%87%E0%A4%9F%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82.%20%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%B0%E0%A5%80%3A%20https%3A%2F%2Fcssdigitalsolution.github.io%2Fcss-signage-app%2Fmarathi-hindi.html%23hindi" target="_blank" rel="noopener">WhatsApp पर शेयर करें (हिंदी)</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 CSS Digital Solution · CSS Signage</span>
+    <span>
+      <a href="./">English Page</a> ·
+      <a href="./gold-rate-board-android-tv.html">Gold Rate Boards</a> ·
+      <a href="./restaurant-menu-board-android-tv.html">Restaurant Menus</a> ·
+      <a href="mailto:cssdigitalsolution@gmail.com">cssdigitalsolution@gmail.com</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>

@@ -82,6 +82,11 @@
       <div class="num" id="playerCount">...</div>
       <div class="sub">CSS-Signage-TV-Player-release.apk</div>
     </div>
+    <div class="card">
+      <div class="label">GitHub Stars</div>
+      <div class="num" id="starCount">...</div>
+      <div class="sub">cssdigitalsolution/css-signage-app</div>
+    </div>
   </div>
   <div class="status" id="statusText">Loading live counts from GitHub API...</div>
 
@@ -111,6 +116,30 @@
       <strong>Google Search Console</strong>
       <span>Google clicks &amp; search impressions</span>
     </a>
+    <a class="link-card" href="https://www.bing.com/webmasters/" target="_blank">
+      <strong>Bing Webmaster Tools</strong>
+      <span>Bing &amp; ChatGPT Search indexing</span>
+    </a>
+    <a class="link-card" href="https://github.com/cssdigitalsolution/css-signage-app/graphs/traffic" target="_blank">
+      <strong>GitHub Traffic &amp; Referrers</strong>
+      <span>14-day visitors &amp; top sources</span>
+    </a>
+    <a class="link-card" href="https://dev.to/dashboard" target="_blank">
+      <strong>dev.to Dashboard</strong>
+      <span>Views &amp; reactions on your 3 articles</span>
+    </a>
+    <a class="link-card" href="https://itch.io/dashboard" target="_blank">
+      <strong>itch.io Dashboard</strong>
+      <span>itch.io views &amp; APK downloads</span>
+    </a>
+    <a class="link-card" href="https://cssdigitalsolution.github.io/css-signage-app/gold-rate-board-android-tv.html" target="_blank">
+      <strong>Gold Rate Page (Jewellers)</strong>
+      <span>Share directly with jewellery shops</span>
+    </a>
+    <a class="link-card" href="https://cssdigitalsolution.github.io/css-signage-app/restaurant-menu-board-android-tv.html" target="_blank">
+      <strong>Menu Board Page (Restaurants)</strong>
+      <span>Share directly with cafés &amp; hotels</span>
+    </a>
     <a class="link-card" href="https://console.firebase.google.com/project/css-signage-doorbell/database" target="_blank">
       <strong>Firebase Console</strong>
       <span>Subscription toggle &amp; live TVs</span>
@@ -123,9 +152,13 @@ async function loadStats() {
   const status = document.getElementById('statusText');
   status.textContent = 'Fetching latest download counts...';
   try {
-    const res = await fetch('https://api.github.com/repos/cssdigitalsolution/css-signage-app/releases');
+    const [res, repoRes] = await Promise.all([
+      fetch('https://api.github.com/repos/cssdigitalsolution/css-signage-app/releases'),
+      fetch('https://api.github.com/repos/cssdigitalsolution/css-signage-app')
+    ]);
     if (!res.ok) throw new Error('GitHub API HTTP ' + res.status);
     const releases = await res.json();
+    const repo = repoRes.ok ? await repoRes.json() : {};
     let controller = 0, player = 0, other = 0;
     for (const rel of releases) {
       for (const asset of (rel.assets || [])) {
@@ -140,6 +173,7 @@ async function loadStats() {
     document.getElementById('controllerCount').textContent = controller.toLocaleString();
     document.getElementById('playerCount').textContent = player.toLocaleString();
     document.getElementById('totalCount').textContent = total.toLocaleString();
+    document.getElementById('starCount').textContent = (repo.stargazers_count ?? 0).toLocaleString();
     status.textContent = 'Updated ' + new Date().toLocaleTimeString() + ' · Releases tracked: ' + releases.length;
   } catch (err) {
     status.textContent = 'Could not load counts: ' + err.message;

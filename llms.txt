@@ -31,6 +31,7 @@ Restaurants, cafés, sweet shops, bakeries, jewellery showrooms (daily gold rate
 - [Uptodown — CSS Signage (Controller)](https://css-signage.en.uptodown.com/android)
 - [Uptodown — CSS Signage Player (TV)](https://css-signage-player.en.uptodown.com/android)
 - [itch.io — CSS Signage](https://cssdigitalsolution.itch.io/css-signage)
+- [Product Hunt — CSS Signage](https://www.producthunt.com/products/css-signage)
 - [Privacy policy](https://cssdigitalsolution.github.io/css-signage-privacy/)
 - [Community: r/CSSSignage](https://www.reddit.com/r/CSSSignage/)
 - Contact: cssdigitalsolution@gmail.com
